@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "c:/Users/deagn/Documents/Ohjelmointi/RObo/robotti/."
+    ],
+    "python.terminal.activateEnvironment": false
+}
